@@ -1,0 +1,12 @@
+Dockerfile
+.dockerignore
+.git
+.gitignore
+.next
+.open-next
+node_modules
+npm-debug.log
+README.md
+.env*.local
+*.md
+wrangler.jsonc

@@ -5,9 +5,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "build:cf": "opennextjs-cloudflare build",
     "start": "next start",
-    "docker:build": "docker build -t isr-test .",
+    "docker:build": "docker build --no-cache -t isr-test .",
     "docker:run": "docker run -p 3000:3000 isr-test",
     "docker:dev": "docker compose up app-dev",
     "docker:dev:build": "docker compose build app-dev"
